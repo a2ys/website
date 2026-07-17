@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 const projects = [
   {
-    title: "meshsync",
+    title: "latchsync",
     description:
       "android-first offline synchronization framework. persistent queues, automatic retries, conflict resolution, and peer-to-peer sync for reliable offline-first apps.",
     technologies: [
@@ -24,7 +24,7 @@ const projects = [
       "workmanager",
       "kotlinx-serialization",
     ],
-    href: "https://github.com/a2ys/meshsync",
+    href: "https://github.com/a2ys/latchsync",
   },
   {
     title: "turflang",
